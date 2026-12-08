@@ -51,4 +51,4 @@ Setting up to run the Web site using Docker is much simpler as the environment i
 - Ensure that you'll be able to authenticate in **SQL Server authentication mode**
 - Confirm that you'll be able to **create a database**
 - Ensure that you have a **mail server with an accessible SMTP port or the ability to deliver mail from a service running on the Web server**
-- The **[latest release of the GRA software](https://github.com/MCLD/greatreadingadventure/releases/latest)** downloaded from GitHub.
+- The **[latest release of the GRA software](https://codeberg.org/MCLD/greatreadingadventure/releases/latest)**

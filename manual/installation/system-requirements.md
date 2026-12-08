@@ -1,6 +1,6 @@
 # System requirements
 
-The GRA requires the following services to run. These services may all be hosted on the same machine or may be hosted on separate machines if desired. As an alternative to installing the GRA directly in a Web server environment, the GRA can be run from a [Docker container](https://www.docker.com/) using our [official Docker images](https://hub.docker.com/r/mcld/gra/) (also [available from the GitHub Container Registry](https://ghcr.io/mcld/gra)).
+The GRA requires the following services to run. These services may all be hosted on the same machine or may be hosted on separate machines if desired. As an alternative to installing the GRA directly in a Web server environment, the GRA can be run from a [Docker container](https://www.docker.com/) using our [official Docker images](https://hub.docker.com/r/mcld/gra/).
 
 ## Web site
 

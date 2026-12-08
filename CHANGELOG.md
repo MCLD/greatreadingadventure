@@ -653,18 +653,18 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 - Everything! First release of 4.0.
 
-[4.7.1]: https://github.com/mcld/greatreadingadventure/tree/v4.7.1
-[4.7.0]: https://github.com/mcld/greatreadingadventure/tree/v4.7.0
-[4.6.0]: https://github.com/mcld/greatreadingadventure/tree/v4.6.0
-[4.5.0]: https://github.com/mcld/greatreadingadventure/tree/v4.5.0
-[4.4.2]: https://github.com/mcld/greatreadingadventure/tree/v4.4.2
-[4.4.1]: https://github.com/mcld/greatreadingadventure/tree/v4.4.1
-[4.4.0]: https://github.com/mcld/greatreadingadventure/tree/v4.4.0
-[4.3.17]: https://github.com/mcld/greatreadingadventure/tree/v4.3.17
-[4.2.1]: https://github.com/mcld/greatreadingadventure/tree/v4.2.1
-[4.2.0]: https://github.com/mcld/greatreadingadventure/tree/v4.2.0
-[4.1.1]: https://github.com/mcld/greatreadingadventure/tree/v4.1.1
-[4.1.0]: https://github.com/mcld/greatreadingadventure/tree/v4.1.0
-[4.0.0]: https://github.com/mcld/greatreadingadventure/tree/v4.0.0
-[4.0.0-beta2]: https://github.com/mcld/greatreadingadventure/tree/v4.0.0-beta2
-[4.0.0-beta1]: https://github.com/mcld/greatreadingadventure/tree/v4.0.0-beta1
+[4.7.1]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.7.1
+[4.7.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.7.0
+[4.6.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.6.0
+[4.5.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.5.0
+[4.4.2]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.4.2
+[4.4.1]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.4.1
+[4.4.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.4.0
+[4.3.17]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.3.17
+[4.2.1]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.2.1
+[4.2.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.2.0
+[4.1.1]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.1.1
+[4.1.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.1.0
+[4.0.0]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.0.0
+[4.0.0-beta2]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.0.0-beta2
+[4.0.0-beta1]: https://codeberg.org/mcld/greatreadingadventure/releases/tag/v4.0.0-beta1
