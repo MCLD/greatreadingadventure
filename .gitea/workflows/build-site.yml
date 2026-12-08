@@ -1,0 +1,56 @@
+name: site-build
+run-name: ${{ github.actor }} is running site-build
+
+on:
+  pull_request:
+    types:
+      - opened
+      - closed
+    paths:
+      - 'docs/**'
+  push:
+    branches:
+      - 'site'
+      - 'release/**'
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  site-build:
+    name: "Build site"
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          bundler-cache: true # runs 'bundle install' and caches installed gems automatically
+          cache-version: 0 # Increment this number if you need to re-download cached gems
+          working-directory: docs
+
+      - name: Build with Jekyll
+        # Outputs to the './_site' directory by default
+        run: cd docs && bundle exec jekyll build
+        env:
+          JEKYLL_ENV: production
+
+      # pull requests from this repo: upload a preview - production untouched
+      - if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: npx surge ./docs/_site www.greatreadingadventure.com --preview
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+
+      # merges to main: publish production
+      - if: github.event_name == 'push'
+        run: npx surge ./docs/_site www.greatreadingadventure.com
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+
