@@ -1,11 +1,11 @@
 name: ci
 run-name: ${{ github.actor }} is running ci
 
-on: [push, pull_request]
+on: [push, pull_request, workflow_dispatch]
 
 jobs:
   build-docker-image:
-    name: "GRA Docker"
+    name: "Build Docker container"
     runs-on: ubuntu-latest
 
     steps:

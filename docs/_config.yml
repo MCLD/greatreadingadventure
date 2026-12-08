@@ -26,7 +26,8 @@ repository: "mcld/gra-site-test"
 
 # Build settings
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
+theme: minimal-mistakes-jekyll
+#remote_theme: mmistakes/minimal-mistakes
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
@@ -50,12 +51,10 @@ include:
 
 # Plugins (previously gems:)
 plugins:
+  - jekyll-feed
+  - jekyll-include-cache
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-  - jekyll-include-cache
 
 og_image: "/assets/images/great-reading-adventure.png"
 
@@ -116,3 +115,4 @@ category_archive:
 tag_archive:
   type: liquid
   path: /tags/
+
