@@ -2,6 +2,6 @@ main:
   - title: "Demo"
     url: http://demo.greatreadingadventure.com/
   - title: "Download"
-    url: https://github.com/MCLD/greatreadingadventure/releases/latest
+    url: https://codeberg.org/MCLD/greatreadingadventure/releases/latest
   - title: "Posts"
     url: /posts/

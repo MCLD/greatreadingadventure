@@ -7,14 +7,14 @@ header:
   overlay_filter: 0.6
   overlay_image: /assets/images/forest@2x.jpg
   actions:
-    - label: "<span class='fas fa-fw fa-laptop-code'></span> See the demo"
+    - label: "<span class='fa-solid fa-fw fa-laptop-code'></span> See the demo"
       url: "http://demo.greatreadingadventure.com/"
 excerpt: >
   The Great Reading Adventure is free open-source software designed to manage online library reading programs.<br />
-  <small><a href="https://github.com/MCLD/greatreadingadventure/releases/latest">Latest release v4.7.1</a></small>
+  <small><a href="https://codeberg.org/MCLD/greatreadingadventure/releases/latest">Latest release v4.7.1</a></small>
 ---
 
-The GRA is free to use, modify, and share. Source code is available on [GitHub](https://github.com/MCLD/greatreadingadventure) and [Codeberg](https://codeberg.org/MCLD/greatreadingadventure). Active development is managed by the [Maricopa County Library District](https://mcldaz.org/). Questions? Join the [discussions](https://github.com/MCLD/greatreadingadventure/discussions)!
+The GRA is free to use, modify, and share. [Source code is available](https://codeberg.org/MCLD/greatreadingadventure). Active development is managed by the [Maricopa County Library District](https://mcldaz.org/).
 
 {% include feature_row %}
 
@@ -33,5 +33,4 @@ The GRA is free to use, modify, and share. Source code is available on [GitHub](
 
 ---
 
-_The Great Reading Adventure was developed by the [Maricopa County Library District](https://mcldaz.org/) with support by the [Arizona State Library, Archives and Public Records](https://www.azlibrary.gov/), a division of the Secretary of State, with federal funds from the [Institute of Museum and Library Services](https://www.imls.gov/)._
-
+_The Great Reading Adventure is developed by the [Maricopa County Library District](https://mcldaz.org/) with initial support by the [Arizona State Library, Archives and Public Records](https://www.azlibrary.gov/), a division of the Secretary of State, with federal funds from the [Institute of Museum and Library Services](https://www.imls.gov/)._

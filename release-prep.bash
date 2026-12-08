@@ -75,7 +75,7 @@ readonly AVATAR_ARCH_NAME=v5.0.0.tar.gz
 if [[ publish -eq 1 ]]; then
     msg "${BLUE}===${NOFORMAT} Downloading and decompressing avatar package: ${AVATAR_ARCH_NAME}"
     
-    curl -Lo defaultavatars.tgz https://github.com/MCLD/gra-avatars/archive/${AVATAR_ARCH_NAME}
+    curl -Lo defaultavatars.tgz https://codeberg.org/MCLD/gra-avatars/archive/${AVATAR_ARCH_NAME}
     readonly AVATAR_ARCH_SIZE=$(du -sh --apparent-size defaultavatars.tgz |cut -f1)
     
     mkdir -p src/GRA.Web/assets/defaultavatars

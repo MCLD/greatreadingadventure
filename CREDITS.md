@@ -45,15 +45,15 @@ The Great Reading Adventure is open source software developed with the help of [
 - [AppHarbor](https://appharbor.com/) - free hosting tier that will run the GRA for testing
 - [AppVeyor](http://www.appveyor.com/) - continuous integration, ensuring code check-ins don't break Windows builds
 - [Codacy](https://www.codacy.com/) - automated code reviews and code analytics
-- [Codeberg](https://codeberg.org/MCLD/greatreadingadventure/) - mirrors the source code
+- [Codeberg](https://codeberg.org/MCLD/greatreadingadventure/) - hosts the source code and releases
 - [Docker](https://www.docker.com/) - containerized builds and deployment
 - [Eleven Giants](http://www.elevengiants.com/) - helped with extraction of avatars from the Glitch public domain game art
-- [GitHub](https://github.com/) - hosts the source code, discussions, issue tracker, continuous integration, Wiki, [www.greatreadingadventure.com](http://www.greatreadingadventure.com/) and more
 - [Glitch public domain game art](https://web.archive.org/web/20240820054744/https://www.glitchthegame.com/public-domain-game-art/) - free fantastic art provided by [Tiny Speck](https://tinyspeck.com/) which can be seen in the default banner and avatars
 - [Mailpit](https://mailpit.axllent.org/) - development mail testing
 - [Open Library](https://openlibrary.org/) - book cover images, title, and author lookups for challenges
 - [Podman](https://podman.io/) - local containers for testing
 - [Read The Docs](https://readthedocs.org/) - powers [the online manual](http://manual.greatreadingadventure.com)
+- [Surge](https://surge.sh/) - hosts [www.greatreadingadventure.com](www.greatreadingadventure.com)
 
 ## <a name="source"></a>Open-source software and components
 
@@ -194,4 +194,3 @@ The Great Reading Adventure uses open source components. You can find informatio
 
 - Tom Select is a lightweight (~16kb gzipped) hybrid of a textbox and select box [tom-select](https://github.com/orchidjs/tom-select)
 - Source on GitHub: [orchidjs/tom-select](https://github.com/orchidjs/tom-select) - [Apache License, Version 2.0](https://github.com/orchidjs/tom-select/blob/master/LICENSE)
-

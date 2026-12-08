@@ -19,7 +19,6 @@ email:
 description: >- # this means to ignore newlines until "baseurl:"
   Adventures, secret codes, challenges, and badges await! Take your literacy program online with
   free, open source software developed by libraries, for libraries.
-github_username: MCLD
 minimal_mistakes_skin: default
 locale: "en-US"
 search: true
@@ -64,44 +63,32 @@ author:
   avatar: "/assets/images/great-reading-adventure.png"
   links:
     - label: "Latest Release"
-      icon: "fas fa-fw fa-download"
-      url: "https://github.com/MCLD/greatreadingadventure/releases/latest"
+      icon: "fa-solid fa-fw fa-download"
+      url: "https://codeberg.org/MCLD/greatreadingadventure/releases/latest"
     - label: "Demo"
-      icon: "fas fa-fw fa-laptop-code"
+      icon: "fa-solid fa-fw fa-laptop-code"
       url: "http://demo.greatreadingadventure.com/"
     - label: "Manual"
-      icon: "fas fa-fw fa-book"
+      icon: "fa-solid fa-fw fa-book"
       url: "https://manual.greatreadingadventure.com/"
-    - label: "Discussions"
-      icon: "fas fa-fw fa-comments"
-      url: "https://github.com/MCLD/greatreadingadventure/discussions"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/MCLD/greatreadingadventure/"
-
-analytics:
-  provider: "google-gtag"
-  google:
-    tracking_id: "UA-58128527-1"
-    anonymize_ip: true
+    - label: "Code"
+      icon: "fa-solid fa-fw fa-code-branch"
+      url: "https://codeberg.org/MCLD/greatreadingadventure"
 
 footer:
   links:
     - label: "Latest Release"
-      icon: "fas fa-fw fa-download"
-      url: "https://github.com/MCLD/greatreadingadventure/releases/latest"
+      icon: "fa-solid fa-fw fa-download"
+      url: "https://codeberg.org/MCLD/greatreadingadventure/releases/latest"
     - label: "Demo"
-      icon: "fas fa-fw fa-laptop-code"
+      icon: "fa-solid fa-fw fa-laptop-code"
       url: "http://demo.greatreadingadventure.com/"
     - label: "Manual"
-      icon: "fas fa-fw fa-book"
+      icon: "fa-solid fa-fw fa-book"
       url: "https://manual.greatreadingadventure.com/"
-    - label: "Discussions"
-      icon: "fas fa-fw fa-comments"
-      url: "https://github.com/MCLD/greatreadingadventure/discussions"
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/MCLD/greatreadingadventure/"
+    - label: "Code"
+      icon: "fa-solid fa-fw fa-code-branch"
+      url: "https://codeberg.org/MCLD/greatreadingadventure"
 
 defaults:
   # _posts
