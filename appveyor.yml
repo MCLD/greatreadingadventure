@@ -1,7 +1,0 @@
-version: 4.7.1-build{build}
-image: Visual Studio 2022
-clone_depth: 1
-before_build:
-  - ps: dotnet restore
-build:
-  verbosity: minimal
